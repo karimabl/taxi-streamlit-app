@@ -1,0 +1,57 @@
+/* Fond général */
+.stApp {
+    background-color: #085ddd;
+}
+
+/* Titre principal */
+h1 {
+    color: #e5e5e6;
+    text-align: center;
+}
+
+/* Sous-titres */
+h2 {
+    color: #ebe7e7;
+}
+
+/* Valeurs des metrics */
+div[data-testid="stMetricValue"] {
+    color: #f0eded;
+    font-size: 24px;
+}
+
+/* Boutons */
+div.stButton > button {
+    background-color: #1f77b4;
+    color: white;
+    border-radius: 8px;
+}
+
+/* ===========================
+   SIDEBAR
+   =========================== */
+
+/* Fond de la barre latérale */
+[data-testid="stSidebar"] {
+    background-color: #1f2937;   /* gris foncé */
+}
+
+/* Texte dans la sidebar */
+[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* Titre sidebar */
+[data-testid="stSidebar"] h2 {
+    color: #facc15;  /* jaune doux */
+}
+
+/* Radio buttons */
+[data-testid="stSidebar"] .stRadio > div {
+    color: white;
+}
+
+/* Selectbox */
+[data-testid="stSidebar"] .stSelectbox > div {
+    color: black;
+}
